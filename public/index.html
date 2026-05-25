@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>电池电极锂离子扩散模拟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔋 电池电极锂离子扩散模拟</h1>
+      <p class="subtitle">基于菲克扩散定律与电化学应力模型的可视化分析</p>
+    </header>
+
+    <div class="main-content">
+      <div class="control-panel">
+        <div class="control-group">
+          <h2>模拟参数</h2>
+          
+          <div class="slider-group">
+            <label for="chargeRate">充电倍率 (C): <span id="chargeRateValue">1.0</span></label>
+            <input type="range" id="chargeRate" min="0.1" max="5" step="0.1" value="1">
+            <div class="range-labels">
+              <span>0.1C</span>
+              <span>5C</span>
+            </div>
+          </div>
+
+          <div class="slider-group">
+            <label for="particleRadius">颗粒半径 (μm): <span id="particleRadiusValue">5.0</span></label>
+            <input type="range" id="particleRadius" min="1" max="15" step="0.5" value="5">
+            <div class="range-labels">
+              <span>1μm</span>
+              <span>15μm</span>
+            </div>
+          </div>
+
+          <div class="slider-group">
+            <label for="gridPoints">网格点数: <span id="gridPointsValue">100</span></label>
+            <input type="range" id="gridPoints" min="50" max="200" step="10" value="100">
+          </div>
+
+          <div class="slider-group">
+            <label for="simSpeed">模拟速度: <span id="simSpeedValue">1.0</span>x</label>
+            <input type="range" id="simSpeed" min="0.1" max="3" step="0.1" value="1">
+          </div>
+
+          <div class="button-group">
+            <button id="startBtn" class="btn btn-primary">开始模拟</button>
+            <button id="pauseBtn" class="btn btn-secondary" disabled>暂停</button>
+            <button id="resetBtn" class="btn btn-warning">重置</button>
+          </div>
+
+          <div class="button-group">
+            <button id="saveParamsBtn" class="btn btn-info">保存参数</button>
+            <button id="loadParamsBtn" class="btn btn-info">加载历史</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h2>电化学参数</h2>
+          <div class="param-list">
+            <div class="param-item">
+              <span>扩散系数 D:</span>
+              <span id="diffusionCoeff">1.0e-12 m²/s</span>
+            </div>
+            <div class="param-item">
+              <span>最大浓度 c_max:</span>
+              <span id="maxConc">3.5e4 mol/m³</span>
+            </div>
+            <div class="param-item">
+              <span>偏摩尔体积 Ω:</span>
+              <span id="partialMolarVol">3.0e-6 m³/mol</span>
+            </div>
+            <div class="param-item">
+              <span>杨氏模量 E:</span>
+              <span id="youngsMod">10 GPa</span>
+            </div>
+            <div class="param-item">
+              <span>泊松比 ν:</span>
+              <span id="poissonsRatio">0.3</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h2>实时数据</h2>
+          <div class="realtime-stats">
+            <div class="stat-item">
+              <span class="stat-label">时间步:</span>
+              <span class="stat-value" id="timeStep">0</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">模拟时间:</span>
+              <span class="stat-value" id="simTime">0.00 s</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">平均浓度:</span>
+              <span class="stat-value" id="avgConc">0.00</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">表面浓度:</span>
+              <span class="stat-value" id="surfaceConc">0.00</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">最大应力:</span>
+              <span class="stat-value" id="maxStress">0.00 MPa</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">SOC:</span>
+              <span class="stat-value" id="soc">0.0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h2>数据存储</h2>
+          <div class="storage-stats">
+            <div class="stat-item">
+              <span id="storageEfficiency" class="storage-label">存储效率: 加载中...</span>
+            </div>
+            <div class="storage-info">
+              <small>基于浓度和应力变化的智能采样</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h2>显示选项</h2>
+          <div class="checkbox-group">
+            <label>
+              <input type="checkbox" id="showConcentration" checked>
+              <span>显示浓度分布</span>
+            </label>
+            <label>
+              <input type="checkbox" id="showStress" checked>
+              <span>显示应力分布</span>
+            </label>
+            <label>
+              <input type="checkbox" id="showCracks" checked>
+              <span>显示裂纹</span>
+            </label>
+            <label>
+              <input type="checkbox" id="showGrid">
+              <span>显示网格</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="visualization-panel">
+        <div class="canvas-container">
+          <h3>电极颗粒截面 - 锂浓度分布</h3>
+          <canvas id="concentrationCanvas" width="600" height="600"></canvas>
+          <div class="color-bar">
+            <div class="color-gradient"></div>
+            <div class="color-labels">
+              <span>低浓度</span>
+              <span>高浓度</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="canvas-container">
+          <h3>径向应力分布</h3>
+          <canvas id="stressCanvas" width="600" height="300"></canvas>
+        </div>
+
+        <div class="canvas-container">
+          <h3>浓度随时间变化曲线</h3>
+          <canvas id="timeSeriesCanvas" width="600" height="250"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div id="historyModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>历史参数记录</h2>
+          <span class="close">&times;</span>
+        </div>
+        <div class="modal-body">
+          <div id="historyList" class="history-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="simulation.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

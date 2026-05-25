@@ -1,0 +1,64 @@
+{
+  "test1": {
+    "concentrationUniform": true,
+    "initialStressZero": true,
+    "initialConcValue": 10500
+  },
+  "test2": {
+    "maxConcentrationDifference": 24500.375,
+    "maxStressDifference": 236615781.71484375,
+    "avgConcCoupled": 10536.76251501573,
+    "avgConcUncoupled": 10521.576833333806,
+    "surfaceConcCoupled": 10562.4345703125,
+    "surfaceConcUncoupled": 10559.0146484375,
+    "couplingEffectExists": true
+  },
+  "test3": {
+    "convergenceData": [
+      {
+        "iterations": 1,
+        "maxChange": 5.810546875,
+        "maxStress": 2301339.75
+      },
+      {
+        "iterations": 2,
+        "maxChange": 5.810546875,
+        "maxStress": 2301339.75
+      },
+      {
+        "iterations": 3,
+        "maxChange": 5.810546875,
+        "maxStress": 2301339.75
+      },
+      {
+        "iterations": 5,
+        "maxChange": 5.810546875,
+        "maxStress": 2301339.75
+      },
+      {
+        "iterations": 10,
+        "maxChange": 5.810546875,
+        "maxStress": 2301339.75
+      }
+    ],
+    "stableAfter3Iter": false
+  },
+  "test4": {
+    "totalSteps": 500,
+    "minConcentration": 0,
+    "maxConcentration": 35000,
+    "maxStress": 300000000,
+    "concentrationPhysical": true,
+    "stressBounded": true,
+    "oscillating": false,
+    "stable": true
+  },
+  "test5": {
+    "initialTotalLi": 5.5813673799004225e-12,
+    "finalTotalLi": 5.600908818196796e-12,
+    "expectedIncrease": 3.739609661450968e-15,
+    "actualIncrease": 1.954143829637314e-14,
+    "errorPercent": 422.5528882816895,
+    "conserved": false
+  }
+}

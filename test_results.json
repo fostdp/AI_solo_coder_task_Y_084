@@ -1,0 +1,291 @@
+{
+  "test1_ratePolarization": [
+    {
+      "chargeRate": 0.1,
+      "surfaceConcentration": 10501.6123046875,
+      "centerConcentration": 10500,
+      "averageConcentration": 10500.372664113576,
+      "polarization": 1.6123046875,
+      "polarizationPercent": 0.015354737770500912,
+      "maxStress": 2285783.25,
+      "simulationTime": 0.20406081012141603
+    },
+    {
+      "chargeRate": 0.5,
+      "surfaceConcentration": 10508.0751953125,
+      "centerConcentration": 10500,
+      "averageConcentration": 10501.883531661242,
+      "polarization": 8.0751953125,
+      "polarizationPercent": 0.0768928286831098,
+      "maxStress": 2307695.25,
+      "simulationTime": 0.20406081012141603
+    },
+    {
+      "chargeRate": 1,
+      "surfaceConcentration": 10516.154296875,
+      "centerConcentration": 10500,
+      "averageConcentration": 10503.769827673957,
+      "polarization": 16.154296875,
+      "polarizationPercent": 0.15379522914181512,
+      "maxStress": 2335051.75,
+      "simulationTime": 0.20406081012141603
+    },
+    {
+      "chargeRate": 2,
+      "surfaceConcentration": 10532.3232421875,
+      "centerConcentration": 10500,
+      "averageConcentration": 10507.545092958535,
+      "polarization": 32.3232421875,
+      "polarizationPercent": 0.30761935258465756,
+      "maxStress": 2389804.25,
+      "simulationTime": 0.20406081012141603
+    },
+    {
+      "chargeRate": 3,
+      "surfaceConcentration": 10548.482421875,
+      "centerConcentration": 10500,
+      "averageConcentration": 10511.318494723351,
+      "polarization": 48.482421875,
+      "polarizationPercent": 0.4612401564973797,
+      "maxStress": 2444529.5,
+      "simulationTime": 0.20406081012141603
+    },
+    {
+      "chargeRate": 5,
+      "surfaceConcentration": 10580.8076171875,
+      "centerConcentration": 10500,
+      "averageConcentration": 10518.865917819196,
+      "polarization": 80.8076171875,
+      "polarizationPercent": 0.7682160588301641,
+      "maxStress": 2553988.75,
+      "simulationTime": 0.20406081012141603
+    }
+  ],
+  "test2_stressThreshold": {
+    "firstCrackStep": null,
+    "crackThresholdStress": null,
+    "fractureToughness": 3000000,
+    "totalCracks": 0,
+    "averageSeverity": 0,
+    "maxSeverity": 0,
+    "stressToToughnessRatio": null
+  },
+  "test3_cycleAging": [
+    {
+      "cycle": 1,
+      "averageConcentration": 10499.860378032472,
+      "capacityRetention": 100,
+      "capacityFade": 0,
+      "maxStress": 2385600,
+      "crackCount": 20,
+      "simulationTime": 0.3060912151821249
+    },
+    {
+      "cycle": 2,
+      "averageConcentration": 10499.85083499155,
+      "capacityRetention": 99.99990911268742,
+      "capacityFade": 0.00009088731258088956,
+      "maxStress": 2394069.75,
+      "crackCount": 20,
+      "simulationTime": 0.6121824303642492
+    },
+    {
+      "cycle": 3,
+      "averageConcentration": 10499.845183171352,
+      "capacityRetention": 99.99985528511263,
+      "capacityFade": 0.00014471488736944593,
+      "maxStress": 2397727.5,
+      "crackCount": 20,
+      "simulationTime": 0.918273645546363
+    },
+    {
+      "cycle": 4,
+      "averageConcentration": 10499.836889855595,
+      "capacityRetention": 99.99977630010275,
+      "capacityFade": 0.0002236998972477977,
+      "maxStress": 2399723.5,
+      "crackCount": 20,
+      "simulationTime": 1.2243648607285011
+    },
+    {
+      "cycle": 5,
+      "averageConcentration": 10499.827947294418,
+      "capacityRetention": 99.99969113172094,
+      "capacityFade": 0.0003088682790632902,
+      "maxStress": 2400966,
+      "crackCount": 20,
+      "simulationTime": 1.5304560759106483
+    },
+    {
+      "cycle": 6,
+      "averageConcentration": 10499.82448044863,
+      "capacityRetention": 99.99965811370294,
+      "capacityFade": 0.00034188629706477514,
+      "maxStress": 2401895,
+      "crackCount": 20,
+      "simulationTime": 1.8365472910927954
+    },
+    {
+      "cycle": 7,
+      "averageConcentration": 10499.826691179856,
+      "capacityRetention": 99.99967916856603,
+      "capacityFade": 0.00032083143396732794,
+      "maxStress": 2402682.5,
+      "crackCount": 20,
+      "simulationTime": 2.1426385062749116
+    },
+    {
+      "cycle": 8,
+      "averageConcentration": 10499.833672095434,
+      "capacityRetention": 99.99974565436037,
+      "capacityFade": 0.0002543456396324473,
+      "maxStress": 2403420.25,
+      "crackCount": 20,
+      "simulationTime": 2.448729721456992
+    },
+    {
+      "cycle": 9,
+      "averageConcentration": 10499.845128828763,
+      "capacityRetention": 99.99985476755728,
+      "capacityFade": 0.00014523244271913427,
+      "maxStress": 2404046.25,
+      "crackCount": 20,
+      "simulationTime": 2.7548209366390726
+    },
+    {
+      "cycle": 10,
+      "averageConcentration": 10499.85018546558,
+      "capacityRetention": 99.99990292664354,
+      "capacityFade": 0.00009707335645714465,
+      "maxStress": 2404435.25,
+      "crackCount": 20,
+      "simulationTime": 3.060912151821153
+    },
+    {
+      "cycle": 11,
+      "averageConcentration": 10499.850342378848,
+      "capacityRetention": 99.99990442107548,
+      "capacityFade": 0.00009557892451539374,
+      "maxStress": 2404648,
+      "crackCount": 20,
+      "simulationTime": 3.3670033670032335
+    },
+    {
+      "cycle": 12,
+      "averageConcentration": 10499.848343517384,
+      "capacityRetention": 99.99988538404651,
+      "capacityFade": 0.00011461595349260278,
+      "maxStress": 2404744,
+      "crackCount": 20,
+      "simulationTime": 3.673094582185314
+    },
+    {
+      "cycle": 13,
+      "averageConcentration": 10499.846474879098,
+      "capacityRetention": 99.99986758725474,
+      "capacityFade": 0.00013241274525910285,
+      "maxStress": 2404773,
+      "crackCount": 20,
+      "simulationTime": 3.9791857973673945
+    },
+    {
+      "cycle": 14,
+      "averageConcentration": 10499.844240530278,
+      "capacityRetention": 99.99984630745921,
+      "capacityFade": 0.00015369254079189432,
+      "maxStress": 2404780.25,
+      "crackCount": 20,
+      "simulationTime": 4.285277012549599
+    },
+    {
+      "cycle": 15,
+      "averageConcentration": 10499.841374046464,
+      "capacityRetention": 99.99981900725035,
+      "capacityFade": 0.0001809927496481123,
+      "maxStress": 2404773.75,
+      "crackCount": 20,
+      "simulationTime": 4.591368227731813
+    },
+    {
+      "cycle": 16,
+      "averageConcentration": 10499.839167065777,
+      "capacityRetention": 99.99979798810715,
+      "capacityFade": 0.00020201189285273813,
+      "maxStress": 2404767.5,
+      "crackCount": 20,
+      "simulationTime": 4.897459442914027
+    },
+    {
+      "cycle": 17,
+      "averageConcentration": 10499.837177715617,
+      "capacityRetention": 99.99977904166323,
+      "capacityFade": 0.00022095833676871734,
+      "maxStress": 2404766,
+      "crackCount": 20,
+      "simulationTime": 5.2035506580962405
+    },
+    {
+      "cycle": 18,
+      "averageConcentration": 10499.835090274984,
+      "capacityRetention": 99.9997591610119,
+      "capacityFade": 0.0002408389881054518,
+      "maxStress": 2404762.5,
+      "crackCount": 20,
+      "simulationTime": 5.509641873278454
+    },
+    {
+      "cycle": 19,
+      "averageConcentration": 10499.833310879078,
+      "capacityRetention": 99.99974221415886,
+      "capacityFade": 0.0002577858411427769,
+      "maxStress": 2404765.75,
+      "crackCount": 20,
+      "simulationTime": 5.815733088460668
+    },
+    {
+      "cycle": 20,
+      "averageConcentration": 10499.831428931462,
+      "capacityRetention": 99.99972429060989,
+      "capacityFade": 0.00027570939010956863,
+      "maxStress": 2404766.5,
+      "crackCount": 20,
+      "simulationTime": 6.121824303642882
+    }
+  ],
+  "test4_storageEfficiency": {
+    "totalSteps": 500,
+    "snapshotsSaved": 5,
+    "snapshotsSkipped": 495,
+    "fixedFrequencySaves": 5,
+    "storageReductionPercent": 0,
+    "savedChanges": [
+      {
+        "step": 50,
+        "concChange": null,
+        "stressChange": null
+      },
+      {
+        "step": 100,
+        "concChange": 0.00009564732142857142,
+        "stressChange": 0.0351981640625
+      },
+      {
+        "step": 200,
+        "concChange": 0.00014140625,
+        "stressChange": 0.0462465703125
+      },
+      {
+        "step": 300,
+        "concChange": 0.00011339285714285714,
+        "stressChange": 0.0327303046875
+      },
+      {
+        "step": 400,
+        "concChange": 0.00009910714285714286,
+        "stressChange": 0.0257985859375
+      }
+    ],
+    "avgChangeConc": null,
+    "avgChangeStress": null
+  }
+}

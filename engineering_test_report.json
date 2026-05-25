@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-05-17T10:33:16.654Z",
+  "results": [
+    {
+      "test": "保存参数",
+      "status": "PASS"
+    },
+    {
+      "test": "初始状态检测",
+      "status": "PASS"
+    },
+    {
+      "test": "保存快照",
+      "status": "FAIL",
+      "error": "read ECONNRESET"
+    },
+    {
+      "test": "无变化检测",
+      "status": "FAIL",
+      "error": ""
+    },
+    {
+      "test": "浓度变化检测",
+      "status": "FAIL",
+      "error": ""
+    },
+    {
+      "test": "应力变化检测",
+      "status": "FAIL",
+      "error": ""
+    },
+    {
+      "test": "最大间隔保存",
+      "status": "FAIL",
+      "error": ""
+    },
+    {
+      "test": "元数据查询",
+      "status": "FAIL",
+      "error": ""
+    },
+    {
+      "test": "系统统计",
+      "status": "FAIL",
+      "error": ""
+    },
+    {
+      "test": "初始平衡验证",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "warned": 0,
+    "failed": 7
+  }
+}
